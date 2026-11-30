@@ -22,10 +22,9 @@ the original firmware.
   [these notes regarding the
   Pluto+](https://github.com/maia-sdr/plutosdr-fw?tab=readme-ov-file#pluto).
 
-* AntSDR E310 and E200. Support for these devices is somewhat experimental. The
-  firmware is located in the
-  [antsdr-fw-patch](https://github.com/maia-sdr/antsdr-fw-patch) Maia SDR
-  fork. This firmware might not be up to date with the latest version of Maia SDR.
+* Other devices may be supported via third party firmware images and forks. See the
+  [Maia SDR README](https://github.com/maia-sdr/maia-sdr#third-party-firmware-images)
+  for a list of known third party images.
 
 # Download the firmware image
 
